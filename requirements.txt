@@ -1,0 +1,5 @@
+Django==5.2.6
+djangorestframework
+djangorestframework-simplejwt[crypto]
+psycopg2-binary        # atau mysqlclient sesuai DB Anda
+python-dotenv          # optional, untuk env
